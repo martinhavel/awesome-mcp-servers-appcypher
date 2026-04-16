@@ -335,6 +335,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.simpleicons.org/stripe" height="14"/> [Stripe](https://github.com/stripe/agent-toolkit/tree/main)<sup><sup>⭐</sup></sup> - Allows you to integrate with Stripe APIs
 - <img src="https://pub.pbkrs.com/files/202211/TNosrY77nCxm6rtU/logo-without-title.svg" height="14"/> [LongPort OpenAPI](https://github.com/longportapp/openapi/tree/main/mcp)<sup><sup>⭐</sup></sup> - Provides real-time stock market data, provides AI access analysis and trading capabilities through MCP.
 - <img src="https://zbd.gg/favicon.ico" height="14"/> [ZBD](https://github.com/zebedeeio/zbd-payments-typescript-sdk/tree/main/packages/mcp-server)<sup><sup>⭐</sup></sup> - Interact with ZBD's payment processing APIs for instant global payments with Bitcoin and Lightning Network
+- <img src="https://cz-agents.dev/favicon.ico" height="14"/> [@czagents/ares](https://github.com/martinhavel/cz-agents-mcp) - Czech Business Register (ARES): company lookup by IČO, full-text search, statutory bodies, VAT status, transparent bank accounts, history. Built-in MOD11 IČO/DIČ validation.
+- <img src="https://cz-agents.dev/favicon.ico" height="14"/> [@czagents/cnb](https://github.com/martinhavel/cz-agents-mcp) - Czech National Bank daily FX rates: official CZK exchange rates, currency conversion, historical rates.
 
 <br />
 
